@@ -7,7 +7,7 @@ import App from "./App.jsx";
 const region = import.meta.env.VITE_AWS_REGION;
 const userPoolId = import.meta.env.VITE_COGNITO_USER_POOL_ID;
 const clientId = import.meta.env.VITE_COGNITO_CLIENT_ID;
-const redirectUri = import.meta.env.VITE_REDIRECT_URI;
+const redirectUri = import.meta.env.VITE_REDIRECT_URI || `${window.location.origin}/`;
 
 const oidcConfig = {
   // "authority" is the identity provider base that publishes the OIDC metadata.
